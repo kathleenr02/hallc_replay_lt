@@ -109,7 +109,7 @@ PLT_SHMS_CPULT                    :          {((pTRIG2_ROC2.npassed)/(P.pTRIG2.s
 =     Tracking Efficiency    =
 =:=:=:=:=:=:=:=:=:=:=:=:=:=:=:
 
-PLT_SHMS_ELec_ALL_Trk_Should		:	{shmsScinShoulde.npassed}
+PLT_SHMS_Elec_ALL_Trk_Should		:	{shmsScinShoulde.npassed}
 PLT_SHMS_Elec_ALL_Trk_Did		:	{shmsScinDide.npassed}
 PLT_SHMS_Elec_Sing_Trk_Should		:	{shmsScinSingShoulde.npassed}
 PLT_SHMS_Elec_Sing_Trk_Did		:	{shmsScinSingDide.npassed}
@@ -118,13 +118,13 @@ PLT_HMS_Elec_ALL_Trk_Did		:	{HMSScinDide.npassed}
 PLT_HMS_Elec_Sing_Trk_Should		:	{HMSScinSingShoulde.npassed}
 PLT_HMS_Elec_Sing_Trk_Did		:	{HMSScinSingDide.npassed}
 
-PLT_SHMS_Elec_ALL_TRACK_EFF             :          {shmsScinDide.npassed / (shmsScinShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((shmsScinShoulde.npassed)*(shmsScinDide.npassed))+((shmsScinDide.npassed)*(shmsScinDide.npassed))) / ((shmsScinShoulde.npassed)*(shmsScinShoulde.npassed)*(shmsScinShoulde.npassed)))):%8.4f}
+PLT_SHMS_Elec_ALL_TRACK_EFF             :          {shmsScinDide.npassed / (shmsScinShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((shmsScinShoulde.npassed)*(shmsScinDide.npassed))-((shmsScinDide.npassed)*(shmsScinDide.npassed))) / ((shmsScinShoulde.npassed)*(shmsScinShoulde.npassed)*(shmsScinShoulde.npassed)))):%8.4f}
 
-PLT_SHMS_Elec_SING_TRACK_EFF		:	   {shmsScinSingDide.npassed / (shmsScinSingShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((shmsScinSingShoulde.npassed)*(shmsScinSingDide.npassed))+((shmsScinSingDide.npassed)*(shmsScinSingDide.npassed))) / ((shmsScinSingShoulde.npassed)*(shmsScinSingShoulde.npassed)*(shmsScinSingShoulde.npassed)))):%8.4f}
+PLT_SHMS_Elec_SING_TRACK_EFF		:	   {shmsScinSingDide.npassed / (shmsScinSingShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((shmsScinSingShoulde.npassed)*(shmsScinSingDide.npassed))-((shmsScinSingDide.npassed)*(shmsScinSingDide.npassed))) / ((shmsScinSingShoulde.npassed)*(shmsScinSingShoulde.npassed)*(shmsScinSingShoulde.npassed)))):%8.4f}
 
-PLT_HMS_Elec_ALL_TRACK_EFF		:          {HMSScinDide.npassed / (HMSScinShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((HMSScinShoulde.npassed)*(HMSScinDide.npassed))+((HMSScinDide.npassed)*(HMSScinDide.npassed))) / ((HMSScinShoulde.npassed)*(HMSScinShoulde.npassed)*(HMSScinShoulde.npassed)))):%8.4f}
+PLT_HMS_Elec_ALL_TRACK_EFF		:          {HMSScinDide.npassed / (HMSScinShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((HMSScinShoulde.npassed)*(HMSScinDide.npassed))-((HMSScinDide.npassed)*(HMSScinDide.npassed))) / ((HMSScinShoulde.npassed)*(HMSScinShoulde.npassed)*(HMSScinShoulde.npassed)))):%8.4f}
 
-PLT_HMS_Elec_SING_TRACK_EFF		:	   {HMSScinSingDide.npassed / (HMSScinSingShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((HMSScinSingShoulde.npassed)*(HMSScinSingDide.npassed))+((HMSScinSingDide.npassed)*(HMSScinSingDide.npassed))) / ((HMSScinSingShoulde.npassed)*(HMSScinSingShoulde.npassed)*(HMSScinSingShoulde.npassed)))):%8.4f}
+PLT_HMS_Elec_SING_TRACK_EFF		:	   {HMSScinSingDide.npassed / (HMSScinSingShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((HMSScinSingShoulde.npassed)*(HMSScinSingDide.npassed))-((HMSScinSingDide.npassed)*(HMSScinSingDide.npassed))) / ((HMSScinSingShoulde.npassed)*(HMSScinSingShoulde.npassed)*(HMSScinSingShoulde.npassed)))):%8.4f}
 
 =:=:=:=:=:=:=:=:=:=:=:=:=:=:=:
 =     Detector Efficiency    =
@@ -143,7 +143,7 @@ PLT_SHMS_Elec_ALL_HGC_Should        :   {SHMSHGCShoulde.npassed}
 PLT_SHMS_Elec_SING_HGC_Did          :   {SHMSHGCSINGDide.npassed}
 PLT_SHMS_Elec_SING_HGC_Should       :   {SHMSHGCSINGShoulde.npassed}
 
-PLT_SHMS_HGC_ALL_Elec_Eff                   :   {SHMSHGCDide.npassed/(SHMSHGCShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSHGCShoulde.npassed)*(SHMSHGCDide.npassed))+((SHMSHGCDide.npassed)*(SHMSHGCDide.npassed))) / ((SHMSHGCDide.npassed)*(SHMSHGCDide.npassed)*(SHMSHGCDide.npassed)))):%8.4f}
+PLT_SHMS_HGC_ALL_Elec_Eff                   :   {SHMSHGCDide.npassed/(SHMSHGCShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSHGCShoulde.npassed)*(SHMSHGCDide.npassed))-((SHMSHGCDide.npassed)*(SHMSHGCDide.npassed))) / ((SHMSHGCDide.npassed)*(SHMSHGCDide.npassed)*(SHMSHGCDide.npassed)))):%8.4f}
 
 PLT_SHMS_HGC_SING_Elec_Eff                  :   {SHMSHGCSINGDide.npassed/(SHMSHGCSINGShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSHGCSINGShoulde.npassed)*(SHMSHGCSINGDide.npassed))-((SHMSHGCSINGDide.npassed)*(SHMSHGCSINGDide.npassed))) / ((SHMSHGCSINGShoulde.npassed)*(SHMSHGCSINGShoulde.npassed)*(SHMSHGCSINGShoulde.npassed)))):%8.4f}
 
@@ -156,7 +156,7 @@ PLT_SHMS_Elec_ALL_Aero_Should               :   {SHMSAeroShoulde.npassed}
 PLT_SHMS_Elec_SING_Aero_Did                 :   {SHMSAeroSINGDide.npassed}
 PLT_SHMS_Elec_SING_Aero_Should              :   {SHMSAeroSINGShoulde.npassed}
 
-PLT_SHMS_Aero_ALL_Elec_Eff                  :   {SHMSAeroDide.npassed/(SHMSAeroShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSAeroShoulde.npassed)*(SHMSAeroDide.npassed))+((SHMSAeroDide.npassed)*(SHMSAeroDide.npassed))) / ((SHMSAeroShoulde.npassed)*(SHMSAeroShoulde.npassed)*(SHMSAeroShoulde.npassed)))):%8.4f}
+PLT_SHMS_Aero_ALL_Elec_Eff                  :   {SHMSAeroDide.npassed/(SHMSAeroShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSAeroShoulde.npassed)*(SHMSAeroDide.npassed))-((SHMSAeroDide.npassed)*(SHMSAeroDide.npassed))) / ((SHMSAeroShoulde.npassed)*(SHMSAeroShoulde.npassed)*(SHMSAeroShoulde.npassed)))):%8.4f}
 
 PLT_SHMS_Aero_SING_Elec_Eff                   :   {SHMSAeroSINGDide.npassed / (SHMSAeroSINGShoulde.npassed+0.0001):%8.4f} +- {(sqrt((((SHMSAeroSINGShoulde.npassed)*(SHMSAeroSINGDide.npassed))-((SHMSAeroSINGDide.npassed)*(SHMSAeroSINGDide.npassed))) / ((SHMSAeroSINGShoulde.npassed)*(SHMSAeroSINGShoulde.npassed)*(SHMSAeroSINGShoulde.npassed)))):%8.4f}
 

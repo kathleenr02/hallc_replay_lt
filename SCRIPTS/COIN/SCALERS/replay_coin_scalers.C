@@ -34,11 +34,11 @@ void replay_coin_scalers (Int_t RunNumber = 0, Int_t MaxEvent = 0,Int_t FirstEve
   pathList.push_back("./raw/../raw.copiedtotape");
   pathList.push_back("./cache");
 
-  const char* ROOTFileNamePattern = "/cache/hallc/c-pionlt/analysis/bcmCalibRuns/coin_replay_scalers_%d_%d.root";
-
+  // const char* ROOTFileNamePattern = "/cache/hallc/c-pionlt/analysis/bcmCalibRuns/coin_replay_scalers_%d_%d.root";
+  const char* ROOTFileNamePattern = "/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Scalers/coin_replay_scalers_%d_%d.root";
   // Load global parameters
   gHcParms->Define("gen_run_number", "Run Number", RunNumber);
-  gHcParms->AddString("g_ctp_database_filename", "DBASE/COIN/standard_KaonLT.database");
+  gHcParms->AddString("g_ctp_database_filename", "DBASE/COIN/standard_PionLT.database");
   gHcParms->Load(gHcParms->GetString("g_ctp_database_filename"), RunNumber);
   gHcParms->Load(gHcParms->GetString("g_ctp_parm_filename"));
   gHcParms->Load(gHcParms->GetString("g_ctp_kinematics_filename"), RunNumber);

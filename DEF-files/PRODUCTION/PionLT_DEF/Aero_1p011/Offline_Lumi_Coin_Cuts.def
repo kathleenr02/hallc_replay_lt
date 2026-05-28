@@ -71,6 +71,19 @@ shmsAeroTrknpepi        P.aero.npeSum > 1.5
 
 shmsScinShould          shmsScinGood && shmsGoodBetanotrk && shmshodstarttime
 
+## SHMS electron tracking cuts
+
+shmsNGCERTrkShoulde     P.ngcer.npeSum > 3.0
+shmsCALTrkShoulde       P.cal.etotnorm > 0.7
+
+shmsScinShoulde         shmsScinShould && shmsNGCERTrkShoulde && shmsCALTrkShoulde
+shmsScinCoinShoulde     shmsScinShoulde && ALL_COIN_events
+shmsScinSingShoulde     shmsScinShoulde && SHMS_event
+
+shmsScinDide            shmsScinShoulde && P.dc.ntrack > 0
+shmsScinCoinDide        shmsScinCoinShoulde && P.dc.ntrack > 0
+shmsScinSingDide        shmsScinSingShoulde && P.dc.ntrack > 0
+
 shmsCerTrkShouldp       shmsHGCTrkShouldp && shmsAeroTrknpep 
 shmsScinShouldp         shmsScinShould && shmsCalTrkShouldp && shmsCerTrkShouldp
 shmsScinCoinShouldp     shmsScinShouldp && ALL_COIN_events

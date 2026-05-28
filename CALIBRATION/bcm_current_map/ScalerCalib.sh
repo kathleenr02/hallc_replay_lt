@@ -68,11 +68,11 @@ if [[ $s_flag = "true" ]]; then
     if [[ $RunType = "HeePSing" ]]; then
 	ROOTPREFIX=PionLT_${SPEC}_HeePSing_replay_production
 	inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/HeeP"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/HeeP"
     elif [[ $RunType = "LumiSing" ]]; then
         ROOTPREFIX=PionLT_${SPEC}_Lumi_replay_production
         inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/Lumi"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/Lumi"
     else
         echo "Please Provide RUNTYPE"
     fi    
@@ -82,19 +82,19 @@ else
     if [[ $RunType = "HeePCoin" ]]; then
         ROOTPREFIX=PionLT_HeePCoin_replay_production
         inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/HeeP"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/HeeP"
     elif [[ $RunType = "LumiCoin" ]]; then
         ROOTPREFIX=PionLT_LumiCoin_replay_production
         inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/Lumi"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/Lumi"
     elif [[ $RunType = "pTRIG6" ]]; then
         ROOTPREFIX=PionLT_Coin_replay_production_pTRIG6
         inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/pTRIG6"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/pTRIG6"
     elif [[ $RunType = "Prod" ]]; then
         ROOTPREFIX=PionLT_Coin_replay_production
         inputFile="${REPLAYPATH}/UTIL_BATCH/InputRunLists/eff_runlist/${RunList}"
-        OUTPUT="/volatile/hallc/c-pionlt/junaid/ROOTfiles/Analysis/PionLT"
+        OUTPUT="/volatile/hallc/c-pionlt/${USER}/ROOTfiles/Analysis/PionLT"
 #        OUTPUT="/cache/hallc/c-pionlt/analysis/PionLT_Fullreplay_Analysis_Files_Pass1_2021/Analysis/PionLT"
     else
         echo "Please Provide RUNTYPE"
