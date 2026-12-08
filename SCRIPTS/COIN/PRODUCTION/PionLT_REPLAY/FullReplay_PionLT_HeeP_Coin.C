@@ -38,7 +38,8 @@ void FullReplay_PionLT_HeeP_Coin (Int_t RunNumber = 0, Int_t MaxEvent = 0) {
 
   //Output file name
   
-  const char* ROOTFileNamePattern = "ROOTfiles/Analysis/HeeP/PionLT_HeePCoin_replay_production_%d_%d.root";
+  // const char* ROOTFileNamePattern = "ROOTfiles/Analysis/HeeP/PionLT_HeePCoin_replay_production_%d_%d.root";
+  const char* ROOTFileNamePattern = "ROOTfiles/Analysis/HeeP/PionLT_HeePCoin_nooffset_%d_%d.root";
   //const char* ROOTFileNamePattern = "/cache/hallc/c-pionlt/analysis/PionLT_Fullreplay_Analysis_Files_Pass1_2021_v2/Analysis/HeeP/PionLT_HeePCoin_replay_production_%d_%d.root";
   //const char* ROOTFileNamePattern = "/cache/hallc/c-pionlt/analysis/PionLT_Fullreplay_Analysis_Files_Pass1_2022_v2/Analysis/HeeP/PionLT_HeePCoin_replay_production_%d_%d.root";
 
@@ -47,7 +48,8 @@ void FullReplay_PionLT_HeeP_Coin (Int_t RunNumber = 0, Int_t MaxEvent = 0) {
   gHcParms->AddString("g_ctp_database_filename", "DBASE/COIN/standard_PionLT.database");
   gHcParms->Load(gHcParms->GetString("g_ctp_database_filename"), RunNumber);
   gHcParms->Load(gHcParms->GetString("g_ctp_parm_filename"));
-  gHcParms->Load(gHcParms->GetString("g_ctp_kinematics_filename"), RunNumber);
+  // gHcParms->Load(gHcParms->GetString("g_ctp_kinematics_filename"), RunNumber);
+  gHcParms->Load("DBASE/COIN/DB_PionLT/standard_PionLT.kinematics_HeeP_nooffset", RunNumber);
   // Load params for COIN trigger configuration
   // gHcParms->Load("PARAM/TRIG/KaonLT_Trig/tcoin_Spring19_Offline.param");
   // //gHcParms->Load("PARAM/TRIG/tcoin.param");
@@ -313,13 +315,13 @@ void FullReplay_PionLT_HeeP_Coin (Int_t RunNumber = 0, Int_t MaxEvent = 0) {
 
 
   // File to record accounting information for cuts
-  analyzer->SetSummaryFile(Form("/volatile/hallc/c-pionlt/junaid/REPORT_OUTPUT/SUMMARY_OUTPUT/HeeP/PionLT_HeePCoin_summary_production_%d_%d.report", RunNumber, MaxEvent));  // optional
+  analyzer->SetSummaryFile(Form("/volatile/hallc/c-pionlt/kramage/REPORT_OUTPUT/SUMMARY_OUTPUT/HeeP/PionLT_HeePCoin_summary_production_%d_%d.report", RunNumber, MaxEvent));  // optional
   // Start the actual analysis.
   analyzer->Process(run);
   // Create report file from template
   //  analyzer->PrintReport("TEMPLATES/COIN/PRODUCTION/COIN_PROD.template",
   analyzer->PrintReport("TEMPLATES/COIN/PRODUCTION/PionLT_TEMP/PionLT_Offline_HEEP_Coin.template",
-  Form("/volatile/hallc/c-pionlt/junaid/REPORT_OUTPUT/Analysis/HeeP/PionLT_replay_HeeP_coin_%d_%d.report", RunNumber, MaxEvent));  // optional
+  Form("/volatile/hallc/c-pionlt/kramage/REPORT_OUTPUT/Analysis/HeeP/PionLT_replay_HeeP_coin_%d_%d.report", RunNumber, MaxEvent));  // optional
   // Helicity scalers output
 //  analyzer->PrintReport("TEMPLATES/HMS/SCALERS/hhelscalers.template",
 //                        Form("/volatile/hallc/c-pionlt/junaid/REPORT_OUTPUT/Scalers/HeeP/PionLT_replay_hms_helicity_scalers_%d_%d.report", RunNumber, MaxEvent));  // optional  
