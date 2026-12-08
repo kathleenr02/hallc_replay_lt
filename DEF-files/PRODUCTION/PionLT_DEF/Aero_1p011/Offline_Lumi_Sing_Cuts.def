@@ -160,6 +160,18 @@ SHMSAeroSINGShoulde     SHMSAeroShoulde && SHMS_event
 SHMSAeroSINGDide        SHMSAeroSINGShoulde && P.aero.npeSum > 1.0
 
 ##################
+###   SHMS CAL  ###
+##################
+
+SHMSNGCe                P.ngcer.npeSum > 3.0
+
+SHMSCALShoulde          SHMSGEN && SHMSNGCe
+SHMSCALSINGShoulde      SHMSCALShoulde && SHMS_event
+
+SHMSCALDide             SHMSCALShoulde && P.cal.etottracknorm > 0.7
+SHMSCALSINGDide         SHMSCALSINGShoulde && P.cal.etottracknorm > 0.7
+
+##################
 ###   HMS CER  ###
 ##################
 

@@ -6,7 +6,7 @@ pcosmicflag=0
 ; If =1 then analyze SHMS singles and coin
 ;    =2 then analyze HMS singles and coin
 ;    =4 then analyze only coin events.
-pHodoEffEventType = 4
+pHodoEffEventType = 1
 
 ; for now manually set hte FADC mode
 ;  1 == Use the pulse int - pulse ped
